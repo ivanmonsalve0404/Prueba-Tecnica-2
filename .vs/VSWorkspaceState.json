@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\TaskManager.Api",
+    "\\TaskManager.Application",
+    "\\TaskManager.Application\\Interfaces",
+    "\\TaskManager.Domain",
+    "\\TaskManager.Domain\\Entities",
+    "\\TaskManager.Infrastructure",
+    "\\TaskManager.Infrastructure\\Persistence",
+    "\\TaskManager.Infrastructure\\Repositories"
+  ],
+  "SelectedNode": "\\TaskManager.Api\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}

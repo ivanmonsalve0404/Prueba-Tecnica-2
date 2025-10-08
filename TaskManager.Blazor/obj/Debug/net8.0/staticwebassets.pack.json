@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\TaskManager\\TaskManager.Blazor\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\TaskManager.Blazor.bundle.scp.css",
+      "PackagePath": "staticwebassets\\TaskManager.Blazor.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\TaskManager\\TaskManager.Blazor\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\TaskManager\\TaskManager.Blazor\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\TaskManager\\TaskManager.Blazor\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\TaskManager\\TaskManager.Blazor\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.TaskManager.Blazor.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.TaskManager.Blazor.props",
+      "PackagePath": "build\\TaskManager.Blazor.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.TaskManager.Blazor.props",
+      "PackagePath": "buildMultiTargeting\\TaskManager.Blazor.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.TaskManager.Blazor.props",
+      "PackagePath": "buildTransitive\\TaskManager.Blazor.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
